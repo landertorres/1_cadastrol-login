@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" placeholder="Sua senha" required>
+
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="mensagem"></p>
+
+        <p style="text-align:center; margin-top:15px;">
+            Não tem conta? <a href="index.html">Cadastre-se aqui</a>
+        </p>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

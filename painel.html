@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2 id="boasVindas"></h2>
+        <button id="logout">Sair</button>
+    </div>
+
+    <script>
+        let usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
+
+        if (!usuarioLogado) {
+            window.location.href = "login.html";
+        } else {
+            document.getElementById("boasVindas").textContent = 
+                `Bem-vindo ao painel, ${usuarioLogado.nome}!`;
+        }
+
+        document.getElementById("logout").addEventListener("click", () => {
+            localStorage.removeItem("usuarioLogado");
+            window.location.href = "login.html";
+        });
+    </script>
+</body>
+</html>
